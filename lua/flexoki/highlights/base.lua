@@ -44,10 +44,12 @@ M.groups = function()
 		["CurSearch"]  = { fg = c['tx'], bg = c['ye-2'], blend = 50 },
 		["Substitute"] = { fg = c['tx'],  bg = c['gr'], blend = 50 },
 
-		["DiffAdd"]    = { fg = c['bg'],   bg = c['gr'] },
-		["DiffChange"] = { fg = c['bg-2'], bg = c['pu'] },
-		["DiffDelete"] = { fg = c['bg-2'], bg = c['re'] },
-		["DiffText"]   = { fg = c['bg'],   bg = c['bl-2'] },
+		-- Background only, so syntax colors stay readable inside diffs. Diff viewers such as
+		-- codediff.nvim derive their character-level highlights from these backgrounds.
+		["DiffAdd"]    = { fg = 'NONE', bg = c['diff-add'] },
+		["DiffChange"] = { fg = 'NONE', bg = c['diff-change'] },
+		["DiffDelete"] = { fg = 'NONE', bg = c['diff-delete'] },
+		["DiffText"]   = { fg = 'NONE', bg = c['diff-text'] },
 
 		--#region Actual text highlighting
 

@@ -19,8 +19,10 @@ local base_colors = {
 	['flexoki-100']         = '#E6E4D9',
 	['flexoki-50']          = '#F2F0E5',
 
+	['flexoki-red-900']     = '#3E1715',
 	['flexoki-red-600']     = '#AF3029',
 	['flexoki-red-400']     = '#D14D41',
+	['flexoki-red-50']      = '#FFE1D5',
 
 	['flexoki-orange-600']  = '#BC5215',
 	['flexoki-orange-400']  = '#DA702C',
@@ -30,16 +32,22 @@ local base_colors = {
 	['flexoki-yellow-400']  = '#D0A215',
 	['flexoki-yellow-100']  = '#FCEEB8',
 
+	['flexoki-green-900']   = '#252D09',
 	['flexoki-green-600']   = '#66800B',
 	['flexoki-green-400']   = '#879A39',
+	['flexoki-green-50']    = '#EDEECF',
 
 	['flexoki-cyan-950']    = '#142625',
 	['flexoki-cyan-600']    = '#24837B',
 	['flexoki-cyan-400']    = '#3AA99F',
 	['flexoki-cyan-50']     = '#EBF2E7',
 
+	['flexoki-blue-900']    = '#12253B',
+	['flexoki-blue-800']    = '#163B66',
 	['flexoki-blue-600']    = '#205EA6',
 	['flexoki-blue-400']    = '#4385BE',
+	['flexoki-blue-150']    = '#ABCFE2',
+	['flexoki-blue-50']     = '#E1ECEB',
 
 	['flexoki-purple-600']  = '#5E409D',
 	['flexoki-purple-400']  = '#8B7EC8',
@@ -76,6 +84,10 @@ local variants = {
 		['pu-2']   = base_colors['flexoki-purple-600'],
 		['ma']     = base_colors['flexoki-magenta-400'],
 		['ma-2']   = base_colors['flexoki-magenta-600'],
+		['diff-add']    = base_colors['flexoki-green-900'],
+		['diff-delete'] = base_colors['flexoki-red-900'],
+		['diff-change'] = base_colors['flexoki-blue-900'],
+		['diff-text']   = base_colors['flexoki-blue-800'],
 	},
 	light = {
 		_name      = 'light',
@@ -104,6 +116,10 @@ local variants = {
 		['pu-2']   = base_colors['flexoki-purple-400'],
 		['ma']     = base_colors['flexoki-magenta-600'],
 		['ma-2']   = base_colors['flexoki-magenta-400'],
+		['diff-add']    = base_colors['flexoki-green-50'],
+		['diff-delete'] = base_colors['flexoki-red-50'],
+		['diff-change'] = base_colors['flexoki-blue-50'],
+		['diff-text']   = base_colors['flexoki-blue-150'],
 	}
 }
 
