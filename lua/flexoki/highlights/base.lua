@@ -168,6 +168,12 @@ M.groups = function()
 		["DiagnosticHint"]  = { fg = c['bl'] },
 		["DiagnosticOk"]    = { fg = c['gr'] },
 
+		["DiagnosticUnderlineError"] = { sp = c['re'], undercurl = true },
+		["DiagnosticUnderlineWarn"]  = { sp = c['ye'], undercurl = true },
+		["DiagnosticUnderlineInfo"]  = { sp = c['cy'], undercurl = true },
+		["DiagnosticUnderlineHint"]  = { sp = c['bl'], undercurl = true },
+		["DiagnosticUnderlineOk"]    = { sp = c['gr'], undercurl = true },
+
 
 		["Added"]   = { fg = c['gr'] },
 		["Removed"] = { fg = c['re'] },
